@@ -1,0 +1,11 @@
+id,expected_label,subject,body
+1,Low,Team Sync Tomorrow,"Hi team, our weekly project standup is scheduled for tomorrow at 10 AM on https://example.org. Please review the agenda beforehand."
+2,Low,Monthly Library Newsletter,"Hello readers, check out our new arrivals and weekend workshop schedule at https://example.edu. Have a great week!"
+3,Low,Receipt for Your Order #4091,"Thank you for shopping with BooksStore. Your order #4091 has shipped. Track delivery details on https://example.com."
+4,Low,Holiday Office Closure Notice,"Please note that the office will remain closed this Friday for maintenance. Normal operations resume Monday morning."
+5,Low,GitHub Pull Request Merged,"Your pull request #14 in repository demo-app has been merged cleanly. View commit history at https://github.com."
+6,High,URGENT: Account Suspended Immediately,"Your account suspended warning! Verify your password and OTP immediately at http://paypa1.com to avoid permanent closure."
+7,High,Action Required: Verify Bank Details,"Dear customer, unusual activity detected. Update your bank details and PIN via http://192.168.45 within 2 hours or face suspension."
+8,High,Claim Your Prize Now - Urgent,"Congratulations! You won a gift card. Click https://bit.ly and enter your password and OTP to unlock your reward immediately."
+9,High,Security Alert: Microsoft Sign-In,"We detected an unrecognized login. Confirm your password right away using http://example.net and open attached invoice.zip."
+10,High,Final Warning: Tax Refund Pending,"Your refund expires today! Submit your bank details and OTP immediately via https://tinyurl.com or download form.exe attachment."
